@@ -1,0 +1,52 @@
+[
+    {
+        "fecha": "2025-01-18",
+        "monto": "945",
+        "descripcion": "Pago de electricidad"
+    },
+    {
+        "fecha": "2025-02-27",
+        "monto": "612",
+        "descripcion": "Compra supermercado"
+    },
+    {
+        "fecha": "2025-03-12",
+        "monto": "853",
+        "descripcion": "Recarga celular"
+    },
+    {
+        "fecha": "2025-04-25",
+        "monto": "777",
+        "descripcion": "Transporte público"
+    },
+    {
+        "fecha": "2025-05-09",
+        "monto": "501",
+        "descripcion": "Pago de internet"
+    },
+    {
+        "fecha": "2025-06-21",
+        "monto": "980",
+        "descripcion": "Compra de libros"
+    },
+    {
+        "fecha": "2025-07-30",
+        "monto": "729",
+        "descripcion": "Gastos médicos"
+    },
+    {
+        "fecha": "2025-09-08",
+        "monto": "654",
+        "descripcion": "Cena en restaurante"
+    },
+    {
+        "fecha": "2025-10-16",
+        "monto": "899",
+        "descripcion": "Suscripción streaming"
+    },
+    {
+        "fecha": "2025-12-05",
+        "monto": "570",
+        "descripcion": "Regalos de navidad"
+    }
+]
